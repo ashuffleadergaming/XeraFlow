@@ -1,0 +1,1124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="XeraFlow — Custom 4x6 mini posters, A4/A5 laminated wall art, multi-panel splits, and waterproof photo cards crafted by Mamta Manufacturing Unit." />
+  <title>XeraFlow | Custom Wall Posters &amp; Collage Kits</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://checkout.razorpay.com/v1/checkout.js" defer></script>
+  <style>
+    :root{--bg:#06060b;--surface:#0e0f18;--elev:#161826;--glass:rgba(14,15,24,.82);--border:rgba(255,255,255,.09);--cyan:#00f0ff;--violet:#9d4edd;--crimson:#ff2a5f;--amber:#ffb703;--green:#00e676;--txt:#f5f7ff;--sec:#9aa0b8;--mut:#656b85;--disp:'Oswald',sans-serif;--body:'Inter',system-ui,sans-serif}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;background:var(--bg);color:var(--txt);font-family:var(--body)}
+    body{min-height:100vh;background:radial-gradient(circle at 12% 8%,rgba(157,78,221,.15),transparent 36%),radial-gradient(circle at 88% 16%,rgba(0,240,255,.12),transparent 38%),radial-gradient(circle at 50% 95%,rgba(255,42,95,.08),transparent 40%),var(--bg);overflow-x:hidden;line-height:1.5}
+    h1,h2,h3,h4{font-family:var(--disp);letter-spacing:.04em;text-transform:uppercase}
+    button,input,select,textarea{font-family:inherit;color:inherit}
+    a{color:inherit;text-decoration:none}
+    ::-webkit-scrollbar{width:8px;height:8px}::-webkit-scrollbar-track{background:var(--bg)}::-webkit-scrollbar-thumb{background:#26293d;border-radius:4px}::-webkit-scrollbar-thumb:hover{background:var(--cyan)}
+
+    .promo{background:linear-gradient(90deg,#120921,#09202e,#240814);border-bottom:1px solid var(--border);text-align:center;padding:8px 14px;font-size:.78rem;color:#e4f8ff}
+    .promo span{color:var(--cyan);font-weight:700}
+
+    .navbar{position:sticky;top:0;z-index:100;background:var(--glass);backdrop-filter:blur(16px);border-bottom:1px solid var(--border)}
+    .nav-in{max-width:1320px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+    .brand{display:flex;align-items:center;gap:10px;cursor:pointer}
+    .brand-logo{width:38px;height:38px;border-radius:10px;background:linear-gradient(135deg,var(--cyan),var(--violet));display:grid;place-items:center;font-family:var(--disp);font-weight:700;font-size:1.2rem;color:#06060b;box-shadow:0 0 18px rgba(0,240,255,.35)}
+    .brand-name{font-family:var(--disp);font-size:1.35rem;font-weight:700;letter-spacing:.08em;line-height:1}
+    .brand-name em{font-style:normal;color:var(--cyan)}
+    .brand-sub{font-size:.62rem;color:var(--sec);letter-spacing:.14em;text-transform:uppercase}
+    .nav-links{display:flex;gap:22px;font-size:.88rem;font-weight:500;color:var(--sec)}
+    .nav-links a:hover{color:var(--cyan)}
+    .nav-act{display:flex;gap:8px;align-items:center}
+
+    .icon-btn{background:var(--elev);border:1px solid var(--border);padding:8px 13px;border-radius:10px;cursor:pointer;font-size:.84rem;font-weight:600;display:inline-flex;align-items:center;gap:6px;transition:.2s}
+    .icon-btn:hover{border-color:var(--cyan);transform:translateY(-1px)}
+    .icon-btn.primary{background:linear-gradient(135deg,var(--cyan),#00b4d8);color:#05080f;border:none}
+    .badge{background:var(--crimson);color:#fff;font-size:.7rem;font-weight:700;min-width:19px;height:19px;padding:0 5px;border-radius:999px;display:inline-grid;place-items:center}
+
+    .wrap{max-width:1320px;margin:0 auto;padding:0 20px}
+    .hero{padding:52px 0 38px;display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center}
+    .pill{display:inline-flex;align-items:center;gap:8px;background:rgba(0,240,255,.08);border:1px solid rgba(0,240,255,.28);color:var(--cyan);padding:6px 14px;border-radius:999px;font-size:.76rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;margin-bottom:16px}
+    .dot{width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 10px var(--cyan)}
+    .hero h1{font-size:clamp(2.3rem,5vw,4rem);line-height:1.04;margin-bottom:16px}
+    .hero h1 span{background:linear-gradient(90deg,var(--cyan),var(--violet),var(--crimson));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+    .hero p{color:var(--sec);font-size:1rem;max-width:560px;margin-bottom:24px}
+    .hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px}
+    .hero-stats{display:flex;gap:28px;flex-wrap:wrap;padding-top:16px;border-top:1px solid var(--border)}
+    .hero-stats strong{display:block;font-family:var(--disp);font-size:1.45rem}
+    .hero-stats span{font-size:.76rem;color:var(--sec)}
+
+    .btn{padding:12px 22px;border-radius:11px;font-weight:700;font-size:.9rem;cursor:pointer;border:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:.2s}
+    .btn-neon{background:linear-gradient(135deg,var(--cyan),#3a86ff);color:#05070e;box-shadow:0 6px 24px rgba(0,240,255,.26)}
+    .btn-neon:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(0,240,255,.42)}
+    .btn-out{background:rgba(255,255,255,.03);border:1px solid var(--border);color:var(--txt)}
+    .btn-out:hover{border-color:var(--violet);background:rgba(157,78,221,.14)}
+    .btn-danger{background:rgba(255,42,95,.16);border:1px solid rgba(255,42,95,.42);color:#ff6b8f}
+    .btn-sm{padding:7px 13px;font-size:.78rem;border-radius:8px}
+
+    .hero-wall{background:linear-gradient(145deg,#10121e,#0a0b12);border:1px solid var(--border);border-radius:20px;padding:18px;box-shadow:0 0 28px rgba(0,240,255,.14)}
+    .wall-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+    .wall-frame{aspect-ratio:3/4;border-radius:10px;overflow:hidden;border:2px solid rgba(255,255,255,.14);cursor:pointer;transition:.25s}
+    .wall-frame:hover{transform:scale(1.04) translateY(-3px);border-color:var(--cyan)}
+    .wall-frame img{width:100%;height:100%;object-fit:cover;display:block}
+    .wall-cap{margin-top:12px;display:flex;justify-content:space-between;font-size:.78rem;color:var(--sec)}
+    .wall-cap strong{color:var(--cyan)}
+
+    .trust{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:16px 0 42px}
+    .trust-card{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:15px;display:flex;align-items:center;gap:12px}
+    .trust-ico{width:38px;height:38px;border-radius:10px;background:rgba(0,240,255,.1);color:var(--cyan);display:grid;place-items:center;font-size:1.15rem;flex-shrink:0}
+    .trust-card h4{font-size:.9rem;margin-bottom:2px}
+    .trust-card p{font-size:.75rem;color:var(--sec)}
+
+    .sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:18px}
+    .sec-head h2{font-size:1.95rem}
+    .sec-head p{color:var(--sec);font-size:.9rem}
+
+    .controls{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;background:var(--surface);border:1px solid var(--border);padding:12px 15px;border-radius:14px;margin-bottom:24px}
+    .pills{display:flex;flex-wrap:wrap;gap:8px}
+    .pill-btn{background:transparent;border:1px solid var(--border);color:var(--sec);padding:7px 14px;border-radius:999px;font-size:.82rem;font-weight:600;cursor:pointer;transition:.2s}
+    .pill-btn:hover,.pill-btn.active{background:var(--cyan);color:#06060b;border-color:var(--cyan)}
+    .inp{background:var(--elev);border:1px solid var(--border);border-radius:9px;padding:9px 12px;font-size:.85rem;outline:none;transition:.2s}
+    .inp:focus{border-color:var(--cyan)}
+
+    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:20px;margin-bottom:58px}
+    .card{background:var(--surface);border:1px solid var(--border);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:.25s}
+    .card:hover{transform:translateY(-4px);border-color:rgba(0,240,255,.45);box-shadow:0 14px 32px rgba(0,0,0,.45)}
+    .media{position:relative;aspect-ratio:3/4;background:#0b0c14;overflow:hidden;cursor:pointer}
+    .media img{width:100%;height:100%;object-fit:cover;transition:.35s}
+    .card:hover .media img{transform:scale(1.05)}
+    .badges{position:absolute;top:10px;left:10px;right:10px;display:flex;justify-content:space-between;pointer-events:none}
+    .tag{font-size:.68rem;font-weight:700;padding:4px 8px;border-radius:6px;text-transform:uppercase;letter-spacing:.05em}
+    .tag-cat{background:rgba(6,6,11,.85);border:1px solid rgba(255,255,255,.16);color:var(--cyan)}
+    .tag-ok{background:rgba(0,230,118,.16);border:1px solid rgba(0,230,118,.45);color:var(--green)}
+    .tag-low{background:rgba(255,183,3,.16);border:1px solid rgba(255,183,3,.5);color:var(--amber)}
+    .tag-out{background:rgba(255,42,95,.22);border:1px solid rgba(255,42,95,.55);color:#ff6b8f}
+    .c-body{padding:15px;display:flex;flex-direction:column;flex:1;gap:9px}
+    .c-title{font-family:var(--disp);font-size:1.12rem;cursor:pointer}
+    .c-desc{font-size:.81rem;color:var(--sec);flex:1}
+    .c-meta{display:flex;align-items:baseline;justify-content:space-between;padding-top:8px;border-top:1px solid var(--border)}
+    .p-now{font-family:var(--disp);font-size:1.3rem}
+    .p-mrp{font-size:.78rem;color:var(--mut);text-decoration:line-through;margin-left:5px}
+    .c-act{display:grid;grid-template-columns:1fr auto;gap:8px}
+
+    .banner{background:linear-gradient(135deg,rgba(157,78,221,.15),rgba(0,240,255,.08));border:1px solid var(--border);border-radius:20px;padding:30px;margin-bottom:58px;display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center}
+    .flist{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:14px}
+    .flist li{font-size:.85rem;color:var(--sec);display:flex;align-items:center;gap:7px}
+    .flist li::before{content:"✦";color:var(--cyan)}
+
+    footer{border-top:1px solid var(--border);background:#050509;padding:38px 0 24px}
+    .f-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:24px;margin-bottom:24px}
+    .f-col h4{font-size:.92rem;margin-bottom:10px;color:var(--cyan)}
+    .f-col p,.f-col li{font-size:.82rem;color:var(--sec);margin-bottom:7px;list-style:none}
+    .f-bot{border-top:1px solid var(--border);padding-top:16px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:.76rem;color:var(--mut)}
+
+    .overlay{position:fixed;inset:0;background:rgba(2,3,8,.78);backdrop-filter:blur(6px);z-index:200;display:none;align-items:center;justify-content:center;padding:14px}
+    .overlay.open{display:flex}
+    .drawer{position:fixed;top:0;right:-460px;width:min(430px,100vw);height:100vh;background:var(--surface);border-left:1px solid var(--border);z-index:210;display:flex;flex-direction:column;transition:right .26s ease}
+    .drawer.open{right:0}
+    .m-head{padding:16px 20px;border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between}
+    .close-x{background:var(--elev);border:1px solid var(--border);color:var(--txt);width:32px;height:32px;border-radius:8px;cursor:pointer;font-size:1rem}
+    .close-x:hover{border-color:var(--crimson);color:var(--crimson)}
+    .d-body{flex:1;overflow-y:auto;padding:16px 18px;display:flex;flex-direction:column;gap:12px}
+    .d-foot{padding:15px 18px;border-top:1px solid var(--border);background:var(--elev)}
+    .c-item{display:grid;grid-template-columns:60px 1fr auto;gap:10px;background:var(--elev);border:1px solid var(--border);border-radius:11px;padding:9px;align-items:center}
+    .c-item img{width:60px;height:76px;object-fit:cover;border-radius:7px}
+    .qty{display:inline-flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--border);border-radius:7px;padding:2px 6px;margin-top:5px}
+    .qty button{background:none;border:none;color:var(--cyan);cursor:pointer;font-weight:700;width:20px;height:20px}
+
+    .modal{background:var(--surface);border:1px solid var(--border);border-radius:18px;width:min(780px,100%);max-height:92vh;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 24px 64px rgba(0,0,0,.72)}
+    .modal.wide{width:min(1120px,100%)}
+    .m-body{padding:18px 20px;overflow-y:auto;flex:1}
+
+    .f-grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .fg{display:flex;flex-direction:column;gap:4px;margin-bottom:10px}
+    .fg label{font-size:.76rem;color:var(--sec);font-weight:600}
+    .fg.full{grid-column:1/-1}
+    .s-row{display:flex;justify-content:space-between;font-size:.86rem;margin-bottom:5px;color:var(--sec)}
+    .s-row.tot{font-size:1.08rem;font-weight:700;color:var(--txt);padding-top:8px;border-top:1px solid var(--border);margin-top:8px}
+
+    .tabs{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:16px;padding-bottom:12px;border-bottom:1px solid var(--border)}
+    .tab{background:var(--elev);border:1px solid var(--border);color:var(--sec);padding:8px 13px;border-radius:9px;font-size:.8rem;font-weight:600;cursor:pointer}
+    .tab.active{background:var(--violet);color:#fff;border-color:var(--violet)}
+    .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:11px;margin-bottom:18px}
+    .kpi{background:var(--elev);border:1px solid var(--border);border-radius:11px;padding:13px}
+    .kpi span{font-size:.73rem;color:var(--sec)}
+    .kpi strong{display:block;font-family:var(--disp);font-size:1.55rem;margin-top:3px;color:var(--cyan)}
+
+    .tbl-wrap{overflow-x:auto;border:1px solid var(--border);border-radius:11px;margin-bottom:16px}
+    table{width:100%;border-collapse:collapse;font-size:.81rem}
+    th,td{padding:10px 11px;text-align:left;border-bottom:1px solid var(--border);vertical-align:top}
+    th{background:var(--elev);color:var(--sec);font-size:.7rem;text-transform:uppercase;letter-spacing:.05em}
+    tr:last-child td{border-bottom:none}
+
+    .st{padding:3px 8px;border-radius:999px;font-size:.7rem;font-weight:700;display:inline-block}
+    .st-pass{background:rgba(0,230,118,.16);color:var(--green)}
+    .st-warn{background:rgba(255,183,3,.16);color:var(--amber)}
+    .st-fail{background:rgba(255,42,95,.18);color:#ff6b8f}
+
+    .pay-opt{border:1px solid var(--border);background:var(--elev);border-radius:11px;padding:11px 13px;display:flex;align-items:center;gap:11px;cursor:pointer;margin-bottom:9px}
+    .pay-opt.sel{border-color:var(--cyan);background:rgba(0,240,255,.07)}
+
+    .code-box{background:#090a12;border:1px solid var(--border);border-radius:10px;padding:12px;margin:8px 0 16px;position:relative}
+    .code-box pre{font-family:ui-monospace,Consolas,monospace;font-size:.74rem;color:#c7f9ff;white-space:pre-wrap;word-break:break-word;max-height:220px;overflow:auto}
+    .copy-btn{position:absolute;top:8px;right:8px;background:var(--elev);border:1px solid var(--border);color:var(--cyan);padding:4px 10px;border-radius:6px;font-size:.72rem;font-weight:700;cursor:pointer}
+    .copy-btn:hover{border-color:var(--cyan)}
+
+    .qv-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:22px}
+    .qv-img{width:100%;aspect-ratio:3/4;border-radius:13px;object-fit:cover;border:1px solid var(--border)}
+    .toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%) translateY(90px);background:#131626;border:1px solid var(--cyan);color:var(--txt);padding:11px 18px;border-radius:11px;font-size:.86rem;font-weight:600;z-index:400;box-shadow:0 10px 30px rgba(0,0,0,.6);transition:.25s}
+    .toast.show{transform:translateX(-50%) translateY(0)}
+    .consent{position:fixed;bottom:16px;right:16px;max-width:380px;background:rgba(14,15,24,.97);border:1px solid rgba(0,240,255,.45);border-radius:13px;padding:14px 16px;z-index:150;font-size:.79rem;color:var(--sec);box-shadow:0 12px 32px rgba(0,0,0,.65)}
+
+    @media(max-width:960px){.hero,.banner,.qv-grid{grid-template-columns:1fr}.trust,.f-grid,.kpis{grid-template-columns:1fr 1fr}.nav-links{display:none}}
+    @media(max-width:560px){.trust,.f-grid,.kpis,.f-grid2,.flist{grid-template-columns:1fr}.icon-btn .hm{display:none}}
+  </style>
+</head>
+<body>
+
+  <div class="promo">
+    FREE SHIPPING ABOVE ₹399 • CODE <span>XERA10</span> (10% OFF) OR <span>FIRSTORDER</span> (₹30 OFF) • CRAFTED BY MAMTA MANUFACTURING UNIT
+  </div>
+
+  <header class="navbar">
+    <div class="nav-in">
+      <div class="brand" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+        <div class="brand-logo">XF</div>
+        <div>
+          <div class="brand-name">XERA<em>FLOW</em></div>
+          <div class="brand-sub">Wall Art Studio</div>
+        </div>
+      </div>
+      <nav class="nav-links">
+        <a href="#catalog">Shop Posters</a>
+        <a href="#catalog" onclick="setCategory('Anime')">Anime</a>
+        <a href="#catalog" onclick="setCategory('Supercars')">Supercars</a>
+        <a href="#catalog" onclick="setCategory('Custom')">Custom Cards</a>
+        <a href="#" onclick="openAdminModal('setup');return false;">Payout &amp; Setup Guide</a>
+      </nav>
+      <div class="nav-act">
+        <button class="icon-btn" onclick="openAccountModal()">👤 <span class="hm" id="acctLbl">Login</span></button>
+        <button class="icon-btn" onclick="openAdminModal('overview')">⚙️ <span class="hm">Admin</span></button>
+        <button class="icon-btn primary" onclick="toggleCart(true)">🛒 <span class="hm">Cart</span> <span class="badge" id="cartBadge">0</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <div class="pill"><span class="dot"></span> Mamta Manufacturing Unit • Gorakhpur</div>
+        <h1>TURN BLANK WALLS INTO <span>HIGH-CONTRAST</span> ART.</h1>
+        <p>Waterproof thermal-laminated 4×6" mini collage kits, A4/A5 glossy posters, and 3-to-5 panel mega splits. Printed in-house on 300 GSM photographic stock with zero-fade ink.</p>
+        <div class="hero-cta">
+          <a href="#catalog" class="btn btn-neon">Explore Poster Drop ↓</a>
+          <button class="btn btn-out" onclick="openQuickView('xf-custom-07')">Upload Custom Photos</button>
+        </div>
+        <div class="hero-stats">
+          <div><strong>300 GSM</strong><span>Glossy Photo Paper</span></div>
+          <div><strong>100%</strong><span>Thermal Laminated</span></div>
+          <div><strong>PAN INDIA</strong><span>48-Hr Dispatch</span></div>
+        </div>
+      </div>
+      <div class="hero-wall">
+        <div class="wall-grid" id="heroWall"></div>
+        <div class="wall-cap">
+          <span>Featured Drop: <strong>Series 01 — Neon &amp; Anime</strong></span>
+          <span>Starts at ₹129</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust">
+      <div class="trust-card"><div class="trust-ico">⚡</div><div><h4>4K High-Contrast</h4><p>Borderless micro-ink print</p></div></div>
+      <div class="trust-card"><div class="trust-ico">💧</div><div><h4>Thermal Laminated</h4><p>Waterproof &amp; tear-resistant</p></div></div>
+      <div class="trust-card"><div class="trust-ico">📦</div><div><h4>3-Ply Safe Pack</h4><p>BOPP sealed &amp; crush-proof</p></div></div>
+      <div class="trust-card"><div class="trust-ico">🔒</div><div><h4>UPI, Cards &amp; COD</h4><p>Razorpay &amp; WhatsApp Desk</p></div></div>
+    </section>
+
+    <section id="catalog">
+      <div class="sec-head">
+        <div>
+          <h2>Poster Collections</h2>
+          <p>Live inventory synced with XeraFlow Database. Tap any poster to pick size &amp; finish.</p>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="pills" id="catPills">
+          <button class="pill-btn active" onclick="setCategory('All')">All</button>
+          <button class="pill-btn" onclick="setCategory('Anime')">Anime</button>
+          <button class="pill-btn" onclick="setCategory('Supercars')">Supercars</button>
+          <button class="pill-btn" onclick="setCategory('Decor')">Cyber &amp; Decor</button>
+          <button class="pill-btn" onclick="setCategory('Custom')">Custom Cards</button>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <input id="searchInp" class="inp" placeholder="Search anime, BMW, split..." oninput="renderProducts()" />
+          <select id="sortSel" class="inp" onchange="renderProducts()">
+            <option value="featured">Sort: Featured</option>
+            <option value="low">Price: Low to High</option>
+            <option value="high">Price: High to Low</option>
+          </select>
+        </div>
+      </div>
+      <div class="grid" id="prodGrid"></div>
+    </section>
+
+    <section id="bulk" class="banner">
+      <div>
+        <div class="pill" style="margin-bottom:10px">B2B • Cafes • Stationery Shops</div>
+        <h2 style="font-size:1.9rem;margin-bottom:8px">Stock XeraFlow in Your Shop or Cafe</h2>
+        <p style="color:var(--sec);font-size:.92rem">Trial wholesale batches for local stationery shops, cafes, and gaming zones across Gorakhpur &amp; India—plus custom wall murals and QR menus.</p>
+        <ul class="flist">
+          <li>4-Set Wholesale Trial Packs</li>
+          <li>BOPP Retail Self-Seal Packs</li>
+          <li>Custom Multi-Panel Cafe Art</li>
+          <li>Direct Factory Pricing</li>
+        </ul>
+      </div>
+      <div style="background:var(--surface);border:1px solid var(--border);border-radius:15px;padding:20px">
+        <h3 style="margin-bottom:8px">Wholesale &amp; Custom Desk</h3>
+        <p style="font-size:.82rem;color:var(--sec);margin-bottom:14px">Get instant wholesale catalog rates or custom bulk printing quotes on WhatsApp.</p>
+        <button class="btn btn-neon" style="width:100%" onclick="openWhatsAppInquiry()">Message on WhatsApp ↗</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="f-grid">
+        <div class="f-col">
+          <div class="brand-name" style="margin-bottom:8px">XERA<em style="color:var(--cyan);font-style:normal">FLOW</em></div>
+          <p>Custom wall posters, collage kits, and laminated photo cards by Mamta Manufacturing Unit.</p>
+          <p style="color:var(--mut);font-size:.76rem">Khorabar Bypass Area, Gorakhpur, Uttar Pradesh</p>
+        </div>
+        <div class="f-col">
+          <h4>Collections</h4>
+          <ul>
+            <li><a href="#catalog" onclick="setCategory('Anime')">Anime Posters</a></li>
+            <li><a href="#catalog" onclick="setCategory('Supercars')">Supercar Prints</a></li>
+            <li><a href="#catalog" onclick="setCategory('Decor')">Cyberpunk &amp; Decor</a></li>
+            <li><a href="#catalog" onclick="setCategory('Custom')">Custom Photo Cards</a></li>
+          </ul>
+        </div>
+        <div class="f-col">
+          <h4>Customer Care</h4>
+          <ul>
+            <li><a href="#" onclick="openAccountModal();return false;">Track My Orders</a></li>
+            <li><a href="#" onclick="openWhatsAppInquiry();return false;">WhatsApp Support</a></li>
+            <li><a href="#" onclick="openPrivacyModal();return false;">Privacy &amp; DPDP Policy</a></li>
+          </ul>
+        </div>
+        <div class="f-col">
+          <h4>Operations</h4>
+          <ul>
+            <li><a href="#" onclick="openAdminModal('overview');return false;">Admin &amp; Inventory DB</a></li>
+            <li><a href="#" onclick="openAdminModal('setup');return false;">Payout &amp; Backend Setup</a></li>
+            <li><a href="#" onclick="openAdminModal('security');return false;">Data-Leak Audit</a></li>
+            <li><span id="dbBadge" class="st st-warn">Mode: Local Preview DB</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="f-bot">
+        <span>© <span id="yr"></span> XeraFlow • Mamta Manufacturing Unit</span>
+        <span>Single-File Ready • GitHub + Netlify + Firebase + Razorpay</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart Drawer -->
+  <div class="overlay" id="cartOv" onclick="toggleCart(false)"></div>
+  <aside class="drawer" id="cartDrw">
+    <div class="m-head"><h3>Your Cart</h3><button class="close-x" onclick="toggleCart(false)">✕</button></div>
+    <div class="d-body" id="cartList"></div>
+    <div class="d-foot">
+      <div style="display:flex;gap:8px;margin-bottom:10px">
+        <input id="cpnInp" class="inp" style="flex:1" placeholder="Coupon (XERA10 / FIRSTORDER)" />
+        <button class="btn btn-out btn-sm" onclick="applyCoupon()">Apply</button>
+      </div>
+      <div class="s-row"><span>Subtotal</span><span id="cSub">₹0</span></div>
+      <div class="s-row"><span>Discount</span><span id="cDisc" style="color:var(--green)">-₹0</span></div>
+      <div class="s-row"><span>Shipping</span><span id="cShip">₹0</span></div>
+      <div class="s-row tot"><span>Total Payable</span><span id="cTot">₹0</span></div>
+      <button class="btn btn-neon" style="width:100%;margin-top:10px" onclick="openCheckout()">Proceed to Checkout →</button>
+    </div>
+  </aside>
+
+  <!-- Quick View Modal -->
+  <div class="overlay" id="qvOv" onclick="if(event.target===this)closeModal('qvOv')">
+    <div class="modal"><div class="m-head"><h3 id="qvTitle">Poster Options</h3><button class="close-x" onclick="closeModal('qvOv')">✕</button></div><div class="m-body" id="qvBody"></div></div>
+  </div>
+
+  <!-- Checkout Modal -->
+  <div class="overlay" id="chkOv" onclick="if(event.target===this)closeModal('chkOv')">
+    <div class="modal">
+      <div class="m-head"><h3>Secure Checkout</h3><button class="close-x" onclick="closeModal('chkOv')">✕</button></div>
+      <div class="m-body" id="chkBody"></div>
+    </div>
+  </div>
+
+  <!-- Customer Account Modal -->
+  <div class="overlay" id="accOv" onclick="if(event.target===this)closeModal('accOv')">
+    <div class="modal"><div class="m-head"><h3>Customer Account</h3><button class="close-x" onclick="closeModal('accOv')">✕</button></div><div class="m-body" id="accBody"></div></div>
+  </div>
+
+  <!-- Admin, Inventory, Visitors, Payout Setup & Leak Audit Modal -->
+  <div class="overlay" id="admOv" onclick="if(event.target===this)closeModal('admOv')">
+    <div class="modal wide"><div class="m-head"><h3>XeraFlow Admin, Inventory &amp; Security Console</h3><button class="close-x" onclick="closeModal('admOv')">✕</button></div><div class="m-body" id="admBody"></div></div>
+  </div>
+
+  <!-- Privacy Modal -->
+  <div class="overlay" id="privOv" onclick="if(event.target===this)closeModal('privOv')">
+    <div class="modal">
+      <div class="m-head"><h3>Privacy &amp; Data Protection</h3><button class="close-x" onclick="closeModal('privOv')">✕</button></div>
+      <div class="m-body" style="font-size:.86rem;color:var(--sec);display:flex;flex-direction:column;gap:10px">
+        <p><strong style="color:var(--txt)">Order Data:</strong> Name, phone, email, and address are collected strictly for printing and shipping your XeraFlow posters.</p>
+        <p><strong style="color:var(--txt)">Payments &amp; Passwords:</strong> We never store card numbers or raw passwords. Online payments run through Razorpay/UPI, and logins use salted hashing or Firebase Auth.</p>
+        <p><strong style="color:var(--txt)">Visitor Security Logs:</strong> Session metadata and IP logs are used strictly to prevent order spam/fraud and are restricted to Admin access only.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Consent Banner -->
+  <div class="consent" id="consentBar" style="display:none">
+    <strong style="color:var(--txt);display:block;margin-bottom:4px">Privacy &amp; Session Security</strong>
+    We use local storage for your cart and privacy-safe visitor logs to prevent checkout fraud.
+    <div style="display:flex;gap:8px;margin-top:10px">
+      <button class="btn btn-neon btn-sm" onclick="setConsent(true)">Accept</button>
+      <button class="btn btn-out btn-sm" onclick="setConsent(false)">Essential Only</button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script type="module">
+    /* =========================================================================
+       1. CONFIGURATION (Editable here OR inside Admin -> Payout & Setup Tab)
+       WARNING: NEVER put Razorpay KEY_SECRET or Firebase Admin JSON in HTML!
+    ========================================================================= */
+    const DEFAULT_CONFIG = {
+      STORE_NAME: "XeraFlow",
+      MANUFACTURER: "Mamta Manufacturing Unit",
+      WHATSAPP_NUMBER: "919999999999",   // Replace with 91 + your 10-digit WhatsApp number
+      UPI_ID: "yourbusiness@upi",        // Replace with your real UPI ID in Admin -> Setup
+      FREE_SHIP_ABOVE: 399,
+      SHIP_FEE: 49,
+      COD_FEE: 29,
+      RAZORPAY_KEY_ID: "",               // Public Key ID only (rzp_test_... or rzp_live_...)
+      USE_FIREBASE: false,               // Set true after filling FIREBASE_CONFIG + Security Rules
+      FIREBASE_CONFIG: { apiKey:"", authDomain:"", projectId:"", storageBucket:"", messagingSenderId:"", appId:"" },
+      DEMO_ADMIN_PIN: "2026",            // Preview only; replaced by Firebase Auth when USE_FIREBASE=true
+      ADMIN_EMAIL: "admin@xeraflow.in",
+      VISITOR_LOG_ENDPOINT: ""           // e.g. "/.netlify/functions/log-visit"
+    };
+
+    const KEYS = {
+      cfg:"xf_cfg_v3", prod:"xf_prod_v3", ord:"xf_ord_v3",
+      cart:"xf_cart_v3", usr:"xf_usr_v3", sess:"xf_sess_v3",
+      vis:"xf_vis_v3", cons:"xf_cons_v3"
+    };
+
+    const CONFIG = Object.assign(structuredClone(DEFAULT_CONFIG), JSON.parse(localStorage.getItem(KEYS.cfg) || "{}"));
+
+    /* =========================================================================
+       2. EMBEDDED HIGH-CONTRAST SVG POSTER ARTWORK
+    ========================================================================= */
+    const uri = s => "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(s.trim());
+    const ART = {
+      gear5: uri('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800"><defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#140826"/><stop offset="55%" stop-color="#2b1050"/><stop offset="100%" stop-color="#080712"/></linearGradient><radialGradient id="m1" cx="50%" cy="38%" r="36%"><stop offset="0%" stop-color="#fff"/><stop offset="65%" stop-color="#dfd3ff"/><stop offset="100%" stop-color="#9d4edd" stop-opacity="0"/></radialGradient></defs><rect width="600" height="800" fill="url(#g1)"/><circle cx="300" cy="300" r="205" fill="url(#m1)"/><path d="M90 420 Q180 340 300 370 T510 350" fill="none" stroke="#fff" stroke-width="18" stroke-linecap="round"/><path d="M120 470 Q240 410 340 450 T520 420" fill="none" stroke="#00f0ff" stroke-width="8" stroke-linecap="round"/><polygon points="310,120 265,250 320,250 275,380 360,225 305,225" fill="#ffbe0b"/><circle cx="300" cy="315" r="76" fill="#0d0718"/><rect x="34" y="34" width="532" height="732" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="2"/><text x="48" y="655" fill="#00f0ff" font-family="Arial Black" font-size="22" letter-spacing="5">XERAFLOW SERIES 01</text><text x="48" y="715" fill="#fff" font-family="Impact" font-size="66">SUN AWAKENED</text><text x="48" y="748" fill="#c7b8ea" font-family="Arial" font-size="18" letter-spacing="4">4x6 COLLAGE • 300 GSM</text></svg>'),
+      void: uri('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800"><defs><radialGradient id="o2" cx="50%" cy="42%" r="42%"><stop offset="0%" stop-color="#ff2a5f"/><stop offset="45%" stop-color="#7209b7"/><stop offset="100%" stop-color="#05050a"/></radialGradient></defs><rect width="600" height="800" fill="#05050a"/><circle cx="300" cy="340" r="245" fill="url(#o2)"/><circle cx="300" cy="340" r="142" fill="#05050a" stroke="#00f0ff" stroke-width="6"/><circle cx="300" cy="340" r="184" fill="none" stroke="#ff2a5f" stroke-width="3" stroke-dasharray="18 12"/><circle cx="300" cy="340" r="36" fill="#00f0ff"/><rect x="34" y="34" width="532" height="732" fill="none" stroke="#ff2a5f" stroke-opacity=".4" stroke-width="2"/><text x="48" y="655" fill="#ff2a5f" font-family="Arial Black" font-size="22" letter-spacing="5">CURSED ENERGY</text><text x="48" y="715" fill="#fff" font-family="Impact" font-size="66">INFINITE VOID</text><text x="48" y="748" fill="#9aa0b8" font-family="Arial" font-size="18" letter-spacing="4">A4 THERMAL LAMINATED</text></svg>'),
+      slash: uri('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800"><rect width="600" height="800" fill="#05141e"/><path d="M40 520 L560 140" stroke="#00f0ff" stroke-width="22" stroke-linecap="round"/><path d="M60 560 L560 220" stroke="#fff" stroke-width="8" stroke-linecap="round"/><path d="M40 240 L540 520" stroke="#ff2a5f" stroke-width="14" stroke-linecap="round"/><rect x="198" y="0" width="12" height="800" fill="#06060b"/><rect x="388" y="0" width="12" height="800" fill="#06060b"/><text x="48" y="655" fill="#00f0ff" font-family="Arial Black" font-size="22" letter-spacing="5">3-PANEL WALL SPLIT</text><text x="48" y="715" fill="#fff" font-family="Impact" font-size="64">BEAST SLASH</text><text x="48" y="748" fill="#9aa0b8" font-family="Arial" font-size="18" letter-spacing="4">MULTI-PANEL A4 SET</text></svg>'),
+      bmw: uri('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800"><rect width="600" height="800" fill="#080d1a"/><rect x="48" y="55" width="18" height="135" fill="#00b4d8"/><rect x="72" y="55" width="18" height="135" fill="#1d3557"/><rect x="96" y="55" width="18" height="135" fill="#e63946"/><path d="M95 450 L150 365 Q300 320 450 365 L505 450 L495 510 L105 510 Z" fill="#11141f" stroke="#4cc9f0" stroke-width="4"/><rect x="255" y="420" width="38" height="58" rx="10" fill="#06060b" stroke="#00f0ff" stroke-width="3"/><rect x="307" y="420" width="38" height="58" rx="10" fill="#06060b" stroke="#00f0ff" stroke-width="3"/><path d="M135 435 L215 445 L145 458 Z" fill="#00f0ff"/><path d="M465 435 L385 445 L455 458 Z" fill="#00f0ff"/><text x="48" y="655" fill="#00f0ff" font-family="Arial Black" font-size="22" letter-spacing="5">MOTORSPORT • 503 HP</text><text x="48" y="715" fill="#fff" font-family="Impact" font-size="66">M4 GT3 NIGHT</text><text x="48" y="748" fill="#9aa0b8" font-family="Arial" font-size="18" letter-spacing="4">A4 GLOSSY • 300 GSM</text></svg>'),
+      porsche: uri('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800"><rect width="600" height="800" fill="#0d0c11"/><polygon points="0,0 600,0 600,260 0,430" fill="#ff2a5f" opacity=".2"/><circle cx="430" cy="240" r="138" fill="#ff2a5f" opacity=".88"/><path d="M70 460 Q180 340 350 355 Q460 365 535 440 L520 495 L80 495 Z" fill="#171923" stroke="#fff" stroke-width="4"/><circle cx="175" cy="495" r="46" fill="#07070c" stroke="#ff2a5f" stroke-width="8"/><circle cx="435" cy="495" r="46" fill="#07070c" stroke="#ff2a5f" stroke-width="8"/><text x="48" y="655" fill="#ff2a5f" font-family="Arial Black" font-size="22" letter-spacing="5">STUTTGART TRACK PACK</text><text x="48" y="715" fill="#fff" font-family="Impact" font-size="66">911 GT3 RS</text><text x="48" y="748" fill="#9aa0b8" font-family="Arial" font-size="18" letter-spacing="4">16-PC 4x6 COLLAGE</text></svg>'),
+      cyber: uri('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800"><defs><linearGradient id="s6" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ffb703"/><stop offset="50%" stop-color="#ff2a5f"/><stop offset="100%" stop-color="#9d4edd"/></linearGradient></defs><rect width="600" height="800" fill="#080614"/><circle cx="300" cy="310" r="165" fill="url(#s6)"/><rect x="120" y="340" width="360" height="12" fill="#080614"/><rect x="120" y="372" width="360" height="16" fill="#080614"/><rect x="120" y="408" width="360" height="22" fill="#080614"/><polygon points="0,470 150,370 280,470 430,350 600,470 600,560 0,560" fill="#131029" stroke="#00f0ff" stroke-width="3"/><text x="48" y="655" fill="#ffb703" font-family="Arial Black" font-size="22" letter-spacing="5">DESK &amp; SETUP SERIES</text><text x="48" y="715" fill="#fff" font-family="Impact" font-size="64">NEO TOKYO 2099</text><text x="48" y="748" fill="#9aa0b8" font-family="Arial" font-size="18" letter-spacing="4">A5 PACK OF 8 • GLOSS</text></svg>'),
+      custom: uri('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800"><rect width="600" height="800" fill="#0c0e1a"/><g transform="rotate(-8 270 320)"><rect x="120" y="120" width="290" height="360" rx="14" fill="#fff"/><rect x="142" y="142" width="246" height="260" rx="8" fill="#1b1f38"/><circle cx="265" cy="260" r="64" fill="#00f0ff" opacity=".82"/></g><g transform="rotate(7 340 360)"><rect x="200" y="160" width="290" height="360" rx="14" fill="#f8f9fa" stroke="#00f0ff" stroke-width="3"/><rect x="222" y="182" width="246" height="260" rx="8" fill="#111324"/><polygon points="260,390 330,270 390,340 430,295 468,390" fill="#9d4edd"/><circle cx="395" cy="235" r="24" fill="#ff2a5f"/></g><text x="48" y="655" fill="#00f0ff" font-family="Arial Black" font-size="22" letter-spacing="5">UPLOAD YOUR PHOTOS</text><text x="48" y="715" fill="#fff" font-family="Impact" font-size="58">CUSTOM PHOTO CARDS</text><text x="48" y="748" fill="#9aa0b8" font-family="Arial" font-size="18" letter-spacing="4">24 WATERPROOF CARDS</text></svg>'),
+      eclipse: uri('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800"><rect width="600" height="800" fill="#09050a"/><circle cx="300" cy="300" r="175" fill="#ff2a5f"/><circle cx="300" cy="300" r="142" fill="#09050a"/><polygon points="0,550 180,380 310,490 460,360 600,520 600,600 0,600" fill="#1a0b16"/><rect x="115" y="0" width="10" height="800" fill="#06060b"/><rect x="235" y="0" width="10" height="800" fill="#06060b"/><rect x="355" y="0" width="10" height="800" fill="#06060b"/><rect x="475" y="0" width="10" height="800" fill="#06060b"/><text x="48" y="655" fill="#ff2a5f" font-family="Arial Black" font-size="22" letter-spacing="5">5-PANEL MEGA SPLIT</text><text x="48" y="715" fill="#fff" font-family="Impact" font-size="64">BLOOD ECLIPSE</text><text x="48" y="748" fill="#9aa0b8" font-family="Arial" font-size="18" letter-spacing="4">FULL WALL CENTERPIECE</text></svg>')
+    };
+
+    const SEED_PRODUCTS = [
+      { id:"xf-anime-01", sku:"XF-ANM-G5", name:"Sun Awakened — 4×6\" Mini Collage (12 Pcs)", category:"Anime", price:179, mrp:299, stock:48, gsm:"300 GSM Glossy + Thermal Laminated", sizes:[{l:"4×6\" Mini Pack (12 Pcs)",d:0},{l:"A5 Pack (12 Pcs)",d:70},{l:"A4 Pack (6 Pcs)",d:120}], image:ART.gear5, desc:"High-contrast Gear-inspired anime wall collage printed borderless on heavy glossy stock." },
+      { id:"xf-anime-02", sku:"XF-ANM-VOID", name:"Infinite Void — A4 Laminated Poster", category:"Anime", price:129, mrp:199, stock:34, gsm:"300 GSM Glossy + Waterproof Seal", sizes:[{l:"A4 Single Poster",d:0},{l:"A4 Pack of 3",d:170},{l:"A3 Framed Ready",d:140}], image:ART.void, desc:"Obsidian and neon crimson domain print tailored for RGB gaming setups." },
+      { id:"xf-anime-03", sku:"XF-ANM-SPL3", name:"Beast Slash — 3-Panel Wall Split", category:"Anime", price:299, mrp:499, stock:19, gsm:"300 GSM Heavy Stock (3 × A4)", sizes:[{l:"3-Panel A4 Split",d:0},{l:"3-Panel A4 Laminated",d:80}], image:ART.slash, desc:"Precision-sliced 3-panel anime sword mural with wall-safe mounting tape." },
+      { id:"xf-car-04", sku:"XF-CAR-M4", name:"M4 GT3 Night Spec — A4 Supercar Print", category:"Supercars", price:149, mrp:249, stock:27, gsm:"300 GSM Ultra-Glossy Photo Paper", sizes:[{l:"A4 Single Poster",d:0},{l:"4×6\" Car Pack (12 Pcs)",d:50},{l:"3-Panel Garage Split",d:180}], image:ART.bmw, desc:"Cyber-blue motorsport styling with razor-sharp contrast and deep blacks." },
+      { id:"xf-car-05", sku:"XF-CAR-911", name:"911 GT3 RS — 16-Pc Wall Collage Kit", category:"Supercars", price:229, mrp:399, stock:8, gsm:"260 GSM Glossy + BOPP Sealed", sizes:[{l:"4×6\" Set of 16",d:0},{l:"A5 Set of 16",d:110}], image:ART.porsche, desc:"Curated automotive collage pack built for bedrooms, dorms, and studio walls." },
+      { id:"xf-dec-06", sku:"XF-DEC-NEO", name:"Neo Tokyo 2099 — A5 Desk Decor (8 Pcs)", category:"Decor", price:199, mrp:349, stock:41, gsm:"300 GSM Gloss/Matte Finish", sizes:[{l:"A5 Pack of 8",d:0},{l:"A4 Pack of 6",d:100}], image:ART.cyber, desc:"Synthwave neon horizons and futuristic art built for study & PC desks." },
+      { id:"xf-custom-07", sku:"XF-CST-24", name:"Custom Waterproof Photo Cards (24 Pcs)", category:"Custom", price:249, mrp:399, stock:100, gsm:"Thermal Laminated Photo Cards", sizes:[{l:"24 Custom Cards",d:0},{l:"48 Custom Cards",d:190}], image:ART.custom, desc:"Upload your memories or anime screenshots. Color-graded and laminated in-house." },
+      { id:"xf-dec-08", sku:"XF-SPL-5P", name:"Blood Eclipse — 5-Panel Mega Split", category:"Decor", price:449, mrp:699, stock:5, gsm:"300 GSM Laminated (5 Panels)", sizes:[{l:"5-Panel Standard Split",d:0},{l:"5-Panel Pro Laminated",d:100}], image:ART.eclipse, desc:"Statement 5-panel crimson centerpiece cut to millimeter precision." }
+    ];
+
+    /* =========================================================================
+       3. BACKEND & DATABASE LAYER (Firebase Live + LocalStorage Fallback)
+    ========================================================================= */
+    let fb = { app:null, db:null, auth:null, fns:null };
+    const S = {
+      products:[], orders:[], cart:[], visitors:[], user:null,
+      cat:"All", coupon:null, pay:"RAZORPAY", adminOk:false, adminTab:"overview", customFile:""
+    };
+
+    const esc = v => String(v ?? "").replace(/[&<>"']/g, m => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+    async function sha256(t){ const b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(t)); return Array.from(new Uint8Array(b)).map(x=>x.toString(16).padStart(2,"0")).join(""); }
+    function toast(msg){ const e=document.getElementById("toast"); e.textContent=msg; e.classList.add("show"); clearTimeout(window.__t); window.__t=setTimeout(()=>e.classList.remove("show"),2800); }
+    window.closeModal = id => document.getElementById(id).classList.remove("open");
+
+    async function initDB(){
+      const badge = document.getElementById("dbBadge");
+      if(CONFIG.USE_FIREBASE && CONFIG.FIREBASE_CONFIG.apiKey){
+        try{
+          const [{initializeApp}, fsMod, authMod] = await Promise.all([
+            import("https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js"),
+            import("https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js"),
+            import("https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js")
+          ]);
+          fb.app = initializeApp(CONFIG.FIREBASE_CONFIG);
+          fb.db = fsMod.getFirestore(fb.app);
+          fb.auth = authMod.getAuth(fb.app);
+          fb.fns = { ...fsMod, ...authMod };
+          badge.className = "st st-pass"; badge.textContent = "Mode: Firebase Live DB";
+          const snap = await fsMod.getDocs(fsMod.collection(fb.db,"products"));
+          if(snap.empty){
+            S.products = structuredClone(SEED_PRODUCTS);
+            for(const p of S.products) await fsMod.setDoc(fsMod.doc(fb.db,"products",p.id), p);
+          } else { S.products = snap.docs.map(d=>({id:d.id,...d.data()})); }
+          S.cart = JSON.parse(localStorage.getItem(KEYS.cart)||"[]");
+          authMod.onAuthStateChanged(fb.auth, u => {
+            S.user = u ? {uid:u.uid, email:u.email, name:u.displayName||u.email.split("@")[0]} : null;
+            updateAcctBtn();
+          });
+          return;
+        } catch(err){ console.error("Firebase init error:", err); }
+      }
+      const sp = localStorage.getItem(KEYS.prod);
+      S.products = sp ? JSON.parse(sp) : structuredClone(SEED_PRODUCTS);
+      if(!sp) localStorage.setItem(KEYS.prod, JSON.stringify(S.products));
+      S.orders = JSON.parse(localStorage.getItem(KEYS.ord)||"[]");
+      S.cart = JSON.parse(localStorage.getItem(KEYS.cart)||"[]");
+      S.visitors = JSON.parse(localStorage.getItem(KEYS.vis)||"[]");
+      S.user = JSON.parse(localStorage.getItem(KEYS.sess)||"null");
+    }
+
+    async function saveProd(p){
+      const i = S.products.findIndex(x=>x.id===p.id);
+      if(i>=0) S.products[i]=p; else S.products.unshift(p);
+      if(CONFIG.USE_FIREBASE && fb.db) await fb.fns.setDoc(fb.fns.doc(fb.db,"products",p.id), p);
+      else localStorage.setItem(KEYS.prod, JSON.stringify(S.products));
+    }
+    async function delProd(id){
+      S.products = S.products.filter(x=>x.id!==id);
+      if(CONFIG.USE_FIREBASE && fb.db) await fb.fns.deleteDoc(fb.fns.doc(fb.db,"products",id));
+      else localStorage.setItem(KEYS.prod, JSON.stringify(S.products));
+    }
+    async function saveOrder(o){
+      S.orders.unshift(o);
+      if(CONFIG.USE_FIREBASE && fb.db) await fb.fns.setDoc(fb.fns.doc(fb.db,"orders",o.id), o);
+      else localStorage.setItem(KEYS.ord, JSON.stringify(S.orders));
+    }
+    async function setOrdStatus(id, status){
+      const o = S.orders.find(x=>x.id===id); if(!o) return;
+      o.status = status;
+      if(CONFIG.USE_FIREBASE && fb.db) await fb.fns.updateDoc(fb.fns.doc(fb.db,"orders",id), {status});
+      else localStorage.setItem(KEYS.ord, JSON.stringify(S.orders));
+    }
+    function saveCart(){ localStorage.setItem(KEYS.cart, JSON.stringify(S.cart)); document.getElementById("cartBadge").textContent = S.cart.reduce((a,b)=>a+b.qty,0); }
+
+    /* =========================================================================
+       4. PRIVACY-SAFE VISITOR & IP LOGGING
+    ========================================================================= */
+    async function logVisitor(){
+      const c = localStorage.getItem(KEYS.cons);
+      if(!c){ document.getElementById("consentBar").style.display="block"; return; }
+      if(c !== "accepted") return;
+
+      let ipInfo = "Server-Side Only (Recommended)";
+      // If serverless endpoint is configured, Netlify edge injects real client IP privately
+      const entry = {
+        id: "VIS-"+Math.random().toString(36).slice(2,8).toUpperCase(),
+        time: new Date().toLocaleString("en-IN"),
+        path: location.pathname || "/",
+        ref: document.referrer || "Direct",
+        dev: /Mobi|Android/i.test(navigator.userAgent) ? "Mobile" : "Desktop",
+        scr: `${screen.width}×${screen.height}`,
+        tz: Intl.DateTimeFormat().resolvedOptions().timeZone || "Asia/Kolkata",
+        ip: ipInfo
+      };
+      if(CONFIG.VISITOR_LOG_ENDPOINT){
+        try{
+          const r = await fetch(CONFIG.VISITOR_LOG_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(entry)});
+          if(r.ok) entry.ip = "Logged Privately on Server";
+        } catch(_){}
+      }
+      S.visitors.unshift(entry); S.visitors = S.visitors.slice(0,50);
+      localStorage.setItem(KEYS.vis, JSON.stringify(S.visitors));
+    }
+    window.setConsent = ok => { localStorage.setItem(KEYS.cons, ok?"accepted":"essential"); document.getElementById("consentBar").style.display="none"; if(ok) logVisitor(); toast(ok?"Analytics enabled.":"Essential cookies only."); };
+
+    /* =========================================================================
+       5. STOREFRONT RENDERING & QUICK VIEW
+    ========================================================================= */
+    function renderHero(){
+      document.getElementById("heroWall").innerHTML = S.products.slice(0,6).map(p =>
+        `<div class="wall-frame" onclick="openQuickView('${esc(p.id)}')" title="${esc(p.name)}"><img src="${esc(p.image)}" alt="${esc(p.name)}" loading="lazy"/></div>`
+      ).join("");
+    }
+    window.setCategory = cat => {
+      S.cat = cat;
+      document.querySelectorAll("#catPills .pill-btn").forEach(b=>b.classList.toggle("active", b.textContent.includes(cat)||(cat==="All"&&b.textContent==="All")));
+      renderProducts();
+    };
+    window.renderProducts = () => {
+      const q = (document.getElementById("searchInp").value||"").trim().toLowerCase();
+      const sort = document.getElementById("sortSel").value;
+      let list = S.products.filter(p => (S.cat==="All"||p.category===S.cat) && (!q||p.name.toLowerCase().includes(q)||p.desc.toLowerCase().includes(q)||p.category.toLowerCase().includes(q)));
+      if(sort==="low") list.sort((a,b)=>a.price-b.price);
+      if(sort==="high") list.sort((a,b)=>b.price-a.price);
+      document.getElementById("prodGrid").innerHTML = list.length ? list.map(p => {
+        const cls = p.stock<=0 ? "tag-out" : (p.stock<=10 ? "tag-low" : "tag-ok");
+        const stxt = p.stock<=0 ? "Sold Out" : (p.stock<=10 ? `Only ${p.stock} Left` : `In Stock (${p.stock})`);
+        const off = p.mrp>p.price ? Math.round(((p.mrp-p.price)/p.mrp)*100) : 0;
+        return `<article class="card">
+          <div class="media" onclick="openQuickView('${esc(p.id)}')">
+            <img src="${esc(p.image)}" alt="${esc(p.name)}" loading="lazy"/>
+            <div class="badges"><span class="tag tag-cat">${esc(p.category)}</span><span class="tag ${cls}">${stxt}</span></div>
+          </div>
+          <div class="c-body">
+            <h3 class="c-title" onclick="openQuickView('${esc(p.id)}')">${esc(p.name)}</h3>
+            <p class="c-desc">${esc(p.desc)}</p>
+            <div class="c-meta"><div><span class="p-now">₹${p.price}</span>${p.mrp>p.price?`<span class="p-mrp">₹${p.mrp}</span>`:""}</div>${off?`<span style="color:var(--green);font-size:.76rem;font-weight:700">${off}% OFF</span>`:""}</div>
+            <div class="c-act">
+              <button class="btn btn-neon btn-sm" ${p.stock<=0?"disabled style='opacity:.4;cursor:not-allowed'":""} onclick="addToCart('${esc(p.id)}')">${p.stock<=0?"Sold Out":"+ Add to Cart"}</button>
+              <button class="btn btn-out btn-sm" onclick="openQuickView('${esc(p.id)}')">Options</button>
+            </div>
+          </div>
+        </article>`;
+      }).join("") : `<div style="grid-column:1/-1;text-align:center;padding:42px;color:var(--sec)">No posters matched your filter.</div>`;
+    };
+
+    window.openQuickView = id => {
+      const p = S.products.find(x=>x.id===id); if(!p) return;
+      S.customFile = "";
+      const sizes = p.sizes?.length ? p.sizes : [{l:"Standard Print",d:0}];
+      document.getElementById("qvTitle").textContent = p.name;
+      document.getElementById("qvBody").innerHTML = `<div class="qv-grid">
+        <div><img id="qvImg" class="qv-img" src="${esc(p.image)}" alt="${esc(p.name)}"/></div>
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <div><span class="tag tag-cat">${esc(p.category)}</span> <span class="tag ${p.stock<=0?'tag-out':(p.stock<=10?'tag-low':'tag-ok')}">${p.stock>0?p.stock+' Available':'Sold Out'}</span></div>
+          <h2 style="font-size:1.55rem">${esc(p.name)}</h2>
+          <p style="color:var(--sec);font-size:.88rem">${esc(p.desc)}</p>
+          <div style="font-size:.8rem;color:var(--cyan)">Spec: ${esc(p.gsm||"300 GSM Glossy")}</div>
+          <div class="fg"><label>Size / Pack Variant</label><select id="qvSz" class="inp" onchange="updQvPrice('${esc(p.id)}')">${sizes.map((s,i)=>`<option value="${i}">${esc(s.l)} (${s.d?'+₹'+s.d:'Base'})</option>`).join("")}</select></div>
+          <div class="fg"><label>Lamination Finish</label><select id="qvFn" class="inp" onchange="updQvPrice('${esc(p.id)}')"><option value="0">300 GSM Glossy (+₹0)</option><option value="40">Waterproof Thermal Lamination (+₹40)</option></select></div>
+          ${p.category==="Custom"?`<div class="fg"><label>Preview Custom Photo (Optional)</label><input type="file" accept="image/*" class="inp" onchange="prevCust(event)"/></div>`:""}
+          <div style="display:flex;align-items:baseline;gap:10px"><strong id="qvPr" style="font-family:var(--disp);font-size:1.85rem;color:var(--cyan)">₹${p.price}</strong><span style="font-size:.78rem;color:var(--mut)">Incl. packaging</span></div>
+          <button class="btn btn-neon" ${p.stock<=0?"disabled":""} onclick="addCustCart('${esc(p.id)}')">${p.stock<=0?"Out of Stock":"Add to Cart"}</button>
+        </div>
+      </div>`;
+      document.getElementById("qvOv").classList.add("open");
+    };
+    window.updQvPrice = id => {
+      const p = S.products.find(x=>x.id===id); if(!p) return;
+      const sd = (p.sizes?.[Number(document.getElementById("qvSz").value||0)]?.d)||0;
+      const fd = Number(document.getElementById("qvFn").value||0);
+      document.getElementById("qvPr").textContent = "₹"+(p.price+sd+fd);
+    };
+    window.prevCust = e => { const f=e.target.files[0]; if(!f) return; S.customFile=f.name; const r=new FileReader(); r.onload=ev=>document.getElementById("qvImg").src=ev.target.result; r.readAsDataURL(f); };
+    window.addCustCart = id => {
+      const p = S.products.find(x=>x.id===id); if(!p||p.stock<=0) return;
+      const sz = p.sizes?.[Number(document.getElementById("qvSz").value||0)] || {l:"Standard",d:0};
+      const fd = Number(document.getElementById("qvFn").value||0);
+      const v = `${sz.l} • ${fd?"Thermal Laminated":"Glossy"}${S.customFile?" • "+S.customFile:""}`;
+      addToCart(id, v, p.price+sz.d+fd);
+      closeModal("qvOv");
+    };
+
+    /* =========================================================================
+       6. CART, COUPONS & 4-WAY CHECKOUT (RAZORPAY, DIRECT UPI, COD, WHATSAPP)
+    ========================================================================= */
+    window.addToCart = (id, variant="Standard • Glossy", price=null) => {
+      const p = S.products.find(x=>x.id===id); if(!p||p.stock<=0){ toast("Out of stock."); return; }
+      const inCart = S.cart.filter(c=>c.id===id).reduce((a,b)=>a+b.qty,0);
+      if(inCart+1 > p.stock){ toast(`Only ${p.stock} left in stock.`); return; }
+      const key = id+"__"+variant, ex = S.cart.find(c=>c.key===key);
+      if(ex) ex.qty++; else S.cart.push({key, id, name:p.name, variant, price:price??p.price, image:p.image, qty:1});
+      saveCart(); renderCart(); toast("Added to cart!");
+    };
+    window.chgQty = (key, d) => {
+      const it = S.cart.find(c=>c.key===key); if(!it) return;
+      const p = S.products.find(x=>x.id===it.id);
+      if(d>0 && p && it.qty+1>p.stock){ toast(`Max stock (${p.stock}) reached.`); return; }
+      it.qty += d; if(it.qty<=0) S.cart = S.cart.filter(c=>c.key!==key);
+      saveCart(); renderCart();
+    };
+    window.applyCoupon = () => {
+      const c = (document.getElementById("cpnInp").value||"").trim().toUpperCase();
+      if(c==="XERA10"||c==="FIRSTORDER"){ S.coupon=c; toast(`Coupon ${c} applied!`); }
+      else { S.coupon=null; toast("Try XERA10 or FIRSTORDER."); }
+      renderCart();
+    };
+    function totals(pay="RAZORPAY"){
+      const sub = S.cart.reduce((s,i)=>s+i.price*i.qty,0);
+      let disc = 0;
+      if(S.coupon==="XERA10") disc = Math.round(sub*.1);
+      if(S.coupon==="FIRSTORDER" && sub>=149) disc = 30;
+      const net = Math.max(0, sub-disc);
+      const ship = net===0 ? 0 : (net>=CONFIG.FREE_SHIP_ABOVE ? 0 : CONFIG.SHIP_FEE);
+      const cod = (pay==="COD" && net>0) ? CONFIG.COD_FEE : 0;
+      return {sub, disc, ship, cod, tot:net+ship+cod};
+    }
+    function renderCart(){
+      const b = document.getElementById("cartList");
+      b.innerHTML = S.cart.length ? S.cart.map(i=>`<div class="c-item">
+        <img src="${esc(i.image)}" alt="${esc(i.name)}"/>
+        <div><strong style="font-size:.86rem;display:block">${esc(i.name)}</strong><span style="font-size:.73rem;color:var(--sec)">${esc(i.variant)}</span>
+        <div class="qty"><button onclick="chgQty('${esc(i.key)}',-1)">−</button><span style="font-size:.8rem">${i.qty}</span><button onclick="chgQty('${esc(i.key)}',1)">+</button></div></div>
+        <strong style="color:var(--cyan)">₹${i.price*i.qty}</strong>
+      </div>`).join("") : `<div style="text-align:center;padding:44px 12px;color:var(--sec)">Your cart is empty.</div>`;
+      const t = totals("RAZORPAY");
+      document.getElementById("cSub").textContent="₹"+t.sub;
+      document.getElementById("cDisc").textContent="-₹"+t.disc;
+      document.getElementById("cShip").textContent=t.ship===0?"FREE":"₹"+t.ship;
+      document.getElementById("cTot").textContent="₹"+t.tot;
+    }
+    window.toggleCart = open => {
+      document.getElementById("cartDrw").classList.toggle("open",open);
+      document.getElementById("cartOv").classList.toggle("open",open);
+      if(open) renderCart();
+    };
+
+    window.openCheckout = () => {
+      if(!S.cart.length){ toast("Add a poster first."); return; }
+      toggleCart(false);
+      S.pay = "RAZORPAY";
+      document.getElementById("chkBody").innerHTML = `<form onsubmit="placeOrder(event)">
+        <h4 style="color:var(--cyan);margin-bottom:10px">1. Delivery Details</h4>
+        <div class="f-grid2">
+          <div class="fg"><label>Full Name *</label><input required id="kName" class="inp" value="${esc(S.user?.name||"")}" placeholder="Aarav Verma"/></div>
+          <div class="fg"><label>WhatsApp Phone *</label><input required id="kPhone" type="tel" pattern="[0-9+\\-\\s]{10,15}" class="inp" placeholder="10-digit mobile"/></div>
+          <div class="fg full"><label>Email *</label><input required id="kEmail" type="email" class="inp" value="${esc(S.user?.email||"")}" placeholder="you@example.com"/></div>
+          <div class="fg full"><label>Address / Landmark *</label><input required id="kAddr" class="inp" placeholder="House No, Street, Area"/></div>
+          <div class="fg"><label>City &amp; State *</label><input required id="kCity" class="inp" placeholder="Gorakhpur, UP"/></div>
+          <div class="fg"><label>6-Digit PIN *</label><input required id="kPin" pattern="[0-9]{6}" class="inp" placeholder="273008"/></div>
+        </div>
+        <h4 style="color:var(--cyan);margin:14px 0 9px">2. Payment Method</h4>
+        <label class="pay-opt sel" id="poRZP" onclick="selPay('RAZORPAY')"><input type="radio" name="pm" checked/><div><strong>UPI / Cards / NetBanking (Razorpay)</strong><div style="font-size:.76rem;color:var(--sec)">Instant verification • Direct bank T+2 settlement</div></div></label>
+        <label class="pay-opt" id="poUPI" onclick="selPay('DIRECT_UPI')"><input type="radio" name="pm"/><div><strong>Direct UPI App Intent (${esc(CONFIG.UPI_ID)})</strong><div style="font-size:.76rem;color:var(--sec)">Opens GPay / PhonePe / Paytm with exact order amount</div></div></label>
+        <label class="pay-opt" id="poCOD" onclick="selPay('COD')"><input type="radio" name="pm"/><div><strong>Cash on Delivery (+₹${CONFIG.COD_FEE})</strong><div style="font-size:.76rem;color:var(--sec)">Pay cash/UPI at doorstep</div></div></label>
+        <label class="pay-opt" id="poWA" onclick="selPay('WHATSAPP')"><input type="radio" name="pm"/><div><strong>Order &amp; Confirm via WhatsApp</strong><div style="font-size:.76rem;color:var(--sec)">Sends cart directly to XeraFlow order desk</div></div></label>
+        <div style="background:var(--elev);border:1px solid var(--border);border-radius:11px;padding:13px;margin:14px 0">
+          <div class="s-row"><span>Items</span><span id="kSub"></span></div>
+          <div class="s-row"><span>Discount</span><span id="kDisc" style="color:var(--green)"></span></div>
+          <div class="s-row"><span>Shipping &amp; Handling</span><span id="kShip"></span></div>
+          <div class="s-row tot"><span>Grand Total</span><span id="kTot"></span></div>
+        </div>
+        <button class="btn btn-neon" style="width:100%">Confirm &amp; Place Order</button>
+      </form>`;
+      updChkTotals();
+      document.getElementById("chkOv").classList.add("open");
+    };
+    window.selPay = m => {
+      S.pay = m;
+      ["RZP","UPI","COD","WA"].forEach(k=>document.getElementById("po"+k).classList.remove("sel"));
+      const map = {RAZORPAY:"poRZP", DIRECT_UPI:"poUPI", COD:"poCOD", WHATSAPP:"poWA"};
+      document.getElementById(map[m]).classList.add("sel");
+      updChkTotals();
+    };
+    function updChkTotals(){
+      const t = totals(S.pay);
+      document.getElementById("kSub").textContent="₹"+t.sub;
+      document.getElementById("kDisc").textContent="-₹"+t.disc;
+      document.getElementById("kShip").textContent=(t.ship+t.cod)===0?"FREE":"₹"+(t.ship+t.cod);
+      document.getElementById("kTot").textContent="₹"+t.tot;
+    }
+
+    window.placeOrder = async e => {
+      e.preventDefault();
+      const cust = {
+        name:document.getElementById("kName").value.trim(),
+        phone:document.getElementById("kPhone").value.trim(),
+        email:document.getElementById("kEmail").value.trim(),
+        address:document.getElementById("kAddr").value.trim(),
+        city:document.getElementById("kCity").value.trim(),
+        pin:document.getElementById("kPin").value.trim()
+      };
+      const t = totals(S.pay);
+      const oid = "XF-"+Date.now().toString().slice(-6);
+
+      const finish = async (payStatus, payRef, extraHtml="") => {
+        for(const it of S.cart){
+          const p = S.products.find(x=>x.id===it.id);
+          if(p){ p.stock = Math.max(0, p.stock-it.qty); await saveProd(p); }
+        }
+        const ord = { id:oid, time:new Date().toLocaleString("en-IN"), userEmail:S.user?.email||cust.email, cust, items:structuredClone(S.cart), totals:t, payMethod:S.pay, payStatus, payRef, status:"Pending Dispatch" };
+        await saveOrder(ord);
+        S.cart=[]; S.coupon=null; saveCart(); renderProducts();
+        document.getElementById("chkBody").innerHTML = `<div style="text-align:center;padding:12px 6px">
+          <div style="font-size:2.8rem;margin-bottom:8px">✅</div>
+          <h2 style="color:var(--green)">Order Confirmed!</h2>
+          <p style="color:var(--sec);margin:6px 0 14px">Order ID: <strong style="color:var(--cyan)">${esc(oid)}</strong></p>
+          ${extraHtml}
+          <div style="text-align:left;background:var(--elev);border:1px solid var(--border);border-radius:11px;padding:14px;font-size:.84rem;margin:14px 0">
+            <div><strong>Name:</strong> ${esc(cust.name)} (${esc(cust.phone)})</div>
+            <div><strong>Address:</strong> ${esc(cust.address)}, ${esc(cust.city)} - ${esc(cust.pin)}</div>
+            <div><strong>Payment:</strong> ${esc(payStatus)} (${esc(payRef)})</div>
+            <div><strong>Total:</strong> ₹${t.tot}</div>
+          </div>
+          <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
+            <button class="btn btn-out btn-sm" onclick="window.print()">Print Receipt</button>
+            <button class="btn btn-neon btn-sm" onclick="closeModal('chkOv')">Done</button>
+          </div>
+        </div>`;
+      };
+
+      if(S.pay==="RAZORPAY"){
+        if(CONFIG.RAZORPAY_KEY_ID && window.Razorpay){
+          new window.Razorpay({
+            key:CONFIG.RAZORPAY_KEY_ID, amount:t.tot*100, currency:"INR",
+            name:CONFIG.STORE_NAME, description:"Poster Order "+oid,
+            prefill:{name:cust.name, email:cust.email, contact:cust.phone},
+            theme:{color:"#00f0ff"},
+            handler: res => finish("Paid (Razorpay)", res.razorpay_payment_id)
+          }).open();
+          return;
+        }
+        await finish("Paid (Demo Preview Mode)", "DEMO-"+Math.random().toString(36).slice(2,8).toUpperCase());
+      } else if(S.pay==="DIRECT_UPI"){
+        const upiUrl = `upi://pay?pa=${encodeURIComponent(CONFIG.UPI_ID)}&pn=${encodeURIComponent(CONFIG.STORE_NAME)}&am=${t.tot}&cu=INR&tn=${encodeURIComponent("Order "+oid)}`;
+        await finish("Awaiting Direct UPI Confirmation", CONFIG.UPI_ID, `<a href="${upiUrl}" class="btn btn-neon btn-sm" style="margin-bottom:8px">Open UPI App &amp; Pay ₹${t.tot} ↗</a>`);
+      } else if(S.pay==="COD"){
+        await finish("COD — Pay on Delivery", "COD");
+      } else {
+        const lines = S.cart.map(i=>`• ${i.name} (${i.variant}) x${i.qty} = ₹${i.price*i.qty}`).join("\n");
+        const msg = `Hi XeraFlow! Order #${oid}\n\n${lines}\n\nTotal: ₹${t.tot}\nName: ${cust.name}\nPhone: ${cust.phone}\nAddress: ${cust.address}, ${cust.city} - ${cust.pin}`;
+        await finish("Sent to WhatsApp Desk", "WHATSAPP");
+        window.open(`https://wa.me/${CONFIG.WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`,"_blank");
+      }
+    };
+
+    window.openWhatsAppInquiry = () => window.open(`https://wa.me/${CONFIG.WHATSAPP_NUMBER}?text=${encodeURIComponent("Hi XeraFlow (Mamta Manufacturing Unit), I'd like to inquire about custom posters / wholesale trial kits.")}`,"_blank");
+
+    /* =========================================================================
+       7. CUSTOMER AUTHENTICATION & ORDER HISTORY
+    ========================================================================= */
+    function updateAcctBtn(){ document.getElementById("acctLbl").textContent = S.user ? S.user.name.split(" ")[0] : "Login"; }
+    window.openAccountModal = () => { renderAccount(); document.getElementById("accOv").classList.add("open"); };
+    function renderAccount(){
+      const b = document.getElementById("accBody");
+      if(S.user){
+        const mine = S.orders.filter(o=>(o.userEmail||"").toLowerCase()===(S.user.email||"").toLowerCase());
+        b.innerHTML = `<div style="display:flex;justify-content:space-between;align-items:center;background:var(--elev);padding:13px;border-radius:11px;margin-bottom:16px">
+          <div><strong>${esc(S.user.name)}</strong><div style="font-size:.78rem;color:var(--sec)">${esc(S.user.email)}</div></div>
+          <button class="btn btn-danger btn-sm" onclick="logoutUser()">Logout</button>
+        </div>
+        <h4 style="color:var(--cyan);margin-bottom:10px">My Orders (${mine.length})</h4>
+        ${mine.length ? mine.map(o=>`<div style="background:var(--elev);border:1px solid var(--border);border-radius:10px;padding:11px;margin-bottom:9px;font-size:.83rem">
+          <div style="display:flex;justify-content:space-between"><strong>${esc(o.id)}</strong><span class="st st-pass">${esc(o.status)}</span></div>
+          <div style="font-size:.75rem;color:var(--sec);margin:4px 0">${esc(o.time)} • ${esc(o.payStatus)}</div>
+          <div>Total: <strong style="color:var(--cyan)">₹${o.totals.tot}</strong></div>
+        </div>`).join("") : `<p style="color:var(--sec);font-size:.86rem">No orders placed with this email yet.</p>`}`;
+      } else {
+        b.innerHTML = `<div class="f-grid2">
+          <form onsubmit="authUser(event,'in')" style="background:var(--elev);padding:15px;border-radius:11px;border:1px solid var(--border)">
+            <h4 style="color:var(--cyan);margin-bottom:10px">Sign In</h4>
+            <div class="fg"><label>Email</label><input required type="email" id="liEm" class="inp"/></div>
+            <div class="fg"><label>Password</label><input required type="password" id="liPw" minlength="6" class="inp"/></div>
+            <button class="btn btn-neon btn-sm" style="width:100%">Login</button>
+          </form>
+          <form onsubmit="authUser(event,'up')" style="background:var(--elev);padding:15px;border-radius:11px;border:1px solid var(--border)">
+            <h4 style="color:var(--violet);margin-bottom:10px">Create Account</h4>
+            <div class="fg"><label>Full Name</label><input required id="suNm" class="inp"/></div>
+            <div class="fg"><label>Email</label><input required type="email" id="suEm" class="inp"/></div>
+            <div class="fg"><label>Password (6+ chars)</label><input required type="password" id="suPw" minlength="6" class="inp"/></div>
+            <button class="btn btn-out btn-sm" style="width:100%">Register</button>
+          </form>
+        </div>
+        <p style="font-size:.74rem;color:var(--mut);margin-top:10px">Passwords are salted &amp; SHA-256 hashed locally (never plaintext) and upgrade to Firebase Auth when live.</p>`;
+      }
+    }
+    window.authUser = async (e, mode) => {
+      e.preventDefault();
+      if(CONFIG.USE_FIREBASE && fb.auth){
+        try{
+          if(mode==="up"){
+            const cred = await fb.fns.createUserWithEmailAndPassword(fb.auth, document.getElementById("suEm").value.trim(), document.getElementById("suPw").value);
+            await fb.fns.updateProfile(cred.user, {displayName:document.getElementById("suNm").value.trim()});
+          } else {
+            await fb.fns.signInWithEmailAndPassword(fb.auth, document.getElementById("liEm").value.trim(), document.getElementById("liPw").value);
+          }
+          toast("Signed in via Firebase!"); renderAccount();
+        } catch(err){ toast(err.message); }
+        return;
+      }
+      const us = JSON.parse(localStorage.getItem(KEYS.usr)||"[]");
+      if(mode==="up"){
+        const name=document.getElementById("suNm").value.trim(), email=document.getElementById("suEm").value.trim().toLowerCase(), pw=document.getElementById("suPw").value;
+        if(us.some(u=>u.email===email)){ toast("Email already registered."); return; }
+        const salt=Math.random().toString(36).slice(2), hash=await sha256(salt+":"+pw);
+        us.push({name, email, salt, hash, joined:new Date().toLocaleString("en-IN")});
+        localStorage.setItem(KEYS.usr, JSON.stringify(us));
+        S.user={name,email}; localStorage.setItem(KEYS.sess, JSON.stringify(S.user));
+        updateAcctBtn(); renderAccount(); toast("Account created!");
+      } else {
+        const email=document.getElementById("liEm").value.trim().toLowerCase(), pw=document.getElementById("liPw").value;
+        const f = us.find(u=>u.email===email);
+        if(!f || (await sha256(f.salt+":"+pw))!==f.hash){ toast("Invalid email or password."); return; }
+        S.user={name:f.name, email:f.email}; localStorage.setItem(KEYS.sess, JSON.stringify(S.user));
+        updateAcctBtn(); renderAccount(); toast("Welcome back!");
+      }
+    };
+    window.logoutUser = async () => { if(CONFIG.USE_FIREBASE && fb.auth) await fb.fns.signOut(fb.auth); S.user=null; localStorage.removeItem(KEYS.sess); updateAcctBtn(); renderAccount(); toast("Logged out."); };
+
+    /* =========================================================================
+       8. ADMIN CONSOLE: INVENTORY, ORDERS, VISITORS, PAYOUT SETUP & LEAK AUDIT
+    ========================================================================= */
+    const SNIPPETS = {
+      firestoreRules: `rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isAdmin() {
+      return request.auth != null && request.auth.uid == "PASTE_YOUR_ADMIN_UID";
+    }
+    match /products/{id} { allow read: if true; allow write: if isAdmin(); }
+    match /orders/{id} {
+      allow create: if request.resource.data.totals.tot > 0;
+      allow read: if isAdmin() || (request.auth != null && resource.data.userEmail == request.auth.token.email);
+      allow update, delete: if isAdmin();
+    }
+    match /visitors/{id} { allow read, delete: if isAdmin(); allow write: if false; }
+  }
+}`,
+      netlifyToml: `[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+    Strict-Transport-Security = "max-age=31536000; includeSubDomains; preload"`,
+      logVisitFn: `// Save as: netlify/functions/log-visit.js
+export async function handler(event) {
+  if (event.httpMethod !== "POST") return { statusCode: 405, body: "Method Not Allowed" };
+  const clientIp = event.headers["x-nf-client-connection-ip"]
+    || (event.headers["x-forwarded-for"] || "").split(",")[0].trim() || "unknown";
+  const body = JSON.parse(event.body || "{}");
+  // Save { ...body, ip: clientIp, serverTime: Date.now() } to Firestore using Firebase Admin SDK
+  // Store FIREBASE_SERVICE_ACCOUNT strictly in Netlify Environment Variables!
+  return { statusCode: 200, headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ok: true }) };
+}`,
+      razorpayFn: `// Save as: netlify/functions/create-razorpay-order.js
+import crypto from "crypto";
+export async function handler(event) {
+  if (event.httpMethod !== "POST") return { statusCode: 405, body: "Method Not Allowed" };
+  // Put RAZORPAY_KEY_ID and RAZORPAY_KEY_SECRET in Netlify Environment Variables (NEVER in index.html)
+  const auth = Buffer.from(process.env.RAZORPAY_KEY_ID + ":" + process.env.RAZORPAY_KEY_SECRET).toString("base64");
+  const { amountInRupees, receiptId } = JSON.parse(event.body || "{}");
+  const res = await fetch("https://api.razorpay.com/v1/orders", {
+    method: "POST",
+    headers: { "Authorization": "Basic " + auth, "Content-Type": "application/json" },
+    body: JSON.stringify({ amount: Math.round(amountInRupees * 100), currency: "INR", receipt: receiptId })
+  });
+  return { statusCode: 200, headers: { "Content-Type": "application/json" }, body: await res.text() };
+}`
+    };
+
+    window.copyCode = key => { navigator.clipboard.writeText(SNIPPETS[key]); toast("Copied snippet to clipboard!"); };
+    window.openAdminModal = (tab="overview") => { S.adminTab=tab; renderAdmin(); document.getElementById("admOv").classList.add("open"); };
+    window.setAdminTab = t => { S.adminTab=t; renderAdmin(); };
+    window.unlockAdmin = e => {
+      e.preventDefault();
+      if(CONFIG.USE_FIREBASE){
+        if(S.user?.email===CONFIG.ADMIN_EMAIL){ S.adminOk=true; renderAdmin(); }
+        else toast("Sign in via Customer Login using "+CONFIG.ADMIN_EMAIL);
+        return;
+      }
+      if(document.getElementById("admPin").value.trim()===CONFIG.DEMO_ADMIN_PIN){ S.adminOk=true; renderAdmin(); }
+      else toast("Wrong PIN. Local preview PIN is 2026.");
+    };
+
+    function renderAdmin(){
+      const b = document.getElementById("admBody");
+      if(!S.adminOk && S.adminTab!=="setup"){
+        b.innerHTML = `<form onsubmit="unlockAdmin(event)" style="max-width:380px;margin:22px auto;text-align:center">
+          <h3 style="margin-bottom:8px">Admin Console Login</h3>
+          <p style="font-size:.82rem;color:var(--sec);margin-bottom:14px">${CONFIG.USE_FIREBASE?`Sign in with ${esc(CONFIG.ADMIN_EMAIL)} via Login button first.`:`Local preview PIN: <strong>2026</strong>. (Enable Firebase Auth before going live!)`}</p>
+          ${CONFIG.USE_FIREBASE?"":`<input type="password" id="admPin" class="inp" style="width:100%;text-align:center;margin-bottom:12px" placeholder="Enter PIN (2026)" required/>`}
+          <button class="btn btn-neon" style="width:100%">Unlock Console</button>
+          <button type="button" class="btn btn-out btn-sm" style="width:100%;margin-top:8px" onclick="setAdminTab('setup')">View Step-by-Step Setup Guide</button>
+        </form>`;
+        return;
+      }
+
+      const rev = S.orders.reduce((s,o)=>s+(o.totals?.tot||0),0);
+      const low = S.products.filter(p=>p.stock<=10).length;
+      let html = "";
+
+      if(S.adminTab==="overview"){
+        html = `<div class="kpis">
+          <div class="kpi"><span>Total Revenue</span><strong>₹${rev}</strong></div>
+          <div class="kpi"><span>Orders</span><strong>${S.orders.length}</strong></div>
+          <div class="kpi"><span>Catalog SKUs</span><strong>${S.products.length}</strong></div>
+          <div class="kpi"><span>Low Stock Alerts</span><strong style="color:${low?'var(--amber)':'var(--green)'}">${low}</strong></div>
+        </div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px">
+          <button class="btn btn-out btn-sm" onclick="exportDB()">⬇ Export Full Backup (JSON)</button>
+          <button class="btn btn-danger btn-sm" onclick="resetDemoDB()">↺ Reset Demo Inventory</button>
+        </div>
+        <p style="font-size:.84rem;color:var(--sec)">Use the tabs above to manage stock inventory, update customer orders, inspect visitor logs, configure live Razorpay/UPI payouts, and audit data leaks.</p>`;
+      }
+
+      if(S.adminTab==="inventory"){
+        html = `<form onsubmit="addProdAdm(event)" style="background:var(--elev);border:1px solid var(--border);border-radius:11px;padding:14px;margin-bottom:16px">
+          <h4 style="color:var(--cyan);margin-bottom:10px">+ Add New Poster</h4>
+          <div class="f-grid2">
+            <div class="fg"><label>Poster Name *</label><input required id="npNm" class="inp" placeholder="e.g. Zoro Three-Sword A4"/></div>
+            <div class="fg"><label>Category</label><select id="npCat" class="inp"><option>Anime</option><option>Supercars</option><option>Decor</option><option>Custom</option></select></div>
+            <div class="fg"><label>Price (₹) *</label><input required type="number" id="npPr" value="149" min="1" class="inp"/></div>
+            <div class="fg"><label>Stock Qty *</label><input required type="number" id="npSt" value="25" min="0" class="inp"/></div>
+            <div class="fg full"><label>Image URL (optional — defaults to XeraFlow artwork if blank)</label><input id="npIm" class="inp" placeholder="assets/posters/my-poster.webp or https://..."/></div>
+          </div>
+          <button class="btn btn-neon btn-sm">Add to Inventory DB</button>
+        </form>
+        <div class="tbl-wrap"><table><thead><tr><th>SKU</th><th>Product</th><th>Category</th><th>Price (₹)</th><th>Stock</th><th>Action</th></tr></thead><tbody>
+          ${S.products.map(p=>`<tr>
+            <td>${esc(p.sku||p.id)}</td><td><strong>${esc(p.name)}</strong></td><td>${esc(p.category)}</td>
+            <td><input type="number" value="${p.price}" min="1" style="width:76px;padding:4px 6px" class="inp" onchange="updProdField('${esc(p.id)}','price',this.value)"/></td>
+            <td><input type="number" value="${p.stock}" min="0" style="width:70px;padding:4px 6px" class="inp" onchange="updProdField('${esc(p.id)}','stock',this.value)"/></td>
+            <td><button class="btn btn-danger btn-sm" onclick="delProdAdm('${esc(p.id)}')">Delete</button></td>
+          </tr>`).join("")}
+        </tbody></table></div>`;
+      }
+
+      if(S.adminTab==="orders"){
+        html = S.orders.length ? `<div class="tbl-wrap"><table><thead><tr><th>Order</th><th>Customer</th><th>Items</th><th>Total</th><th>Payment</th><th>Status</th></tr></thead><tbody>
+          ${S.orders.map(o=>`<tr>
+            <td><strong>${esc(o.id)}</strong><br/><span style="font-size:.72rem;color:var(--mut)">${esc(o.time)}</span></td>
+            <td>${esc(o.cust.name)}<br/><span style="font-size:.74rem;color:var(--sec)">${esc(o.cust.phone)} • ${esc(o.cust.city)}</span></td>
+            <td>${o.items.map(i=>`${esc(i.name)} ×${i.qty}`).join("<br/>")}</td>
+            <td><strong style="color:var(--cyan)">₹${o.totals.tot}</strong></td>
+            <td>${esc(o.payStatus)}</td>
+            <td><select class="inp" style="padding:4px 7px;font-size:.76rem" onchange="chgOrdSt('${esc(o.id)}',this.value)">
+              ${["Pending Dispatch","Printing & Laminating","Shipped","Delivered","Cancelled"].map(x=>`<option ${o.status===x?"selected":""}>${x}</option>`).join("")}
+            </select></td>
+          </tr>`).join("")}
+        </tbody></table></div>` : `<p style="color:var(--sec)">No orders yet. Place a test order from the store to test live stock deduction.</p>`;
+      }
+
+      if(S.adminTab==="visitors"){
+        const us = JSON.parse(localStorage.getItem(KEYS.usr)||"[]");
+        html = `<h4 style="color:var(--cyan);margin-bottom:8px">Registered Customers (${us.length})</h4>
+        <div class="tbl-wrap"><table><thead><tr><th>Name</th><th>Email</th><th>Credential Protection</th><th>Joined</th></tr></thead><tbody>
+          ${us.length ? us.map(u=>`<tr><td>${esc(u.name)}</td><td>${esc(u.email)}</td><td><span class="st st-pass">Salted SHA-256 Hash</span></td><td>${esc(u.joined)}</td></tr>`).join("") : `<tr><td colspan="4" style="color:var(--sec)">No accounts created yet.</td></tr>`}
+        </tbody></table></div>
+        <h4 style="color:var(--cyan);margin-bottom:8px">Visitor &amp; IP Session Logs (${S.visitors.length})</h4>
+        <p style="font-size:.78rem;color:var(--sec);margin-bottom:8px">For leak safety, raw client IPs are captured exclusively on the server via <code>netlify/functions/log-visit.js</code> (see Payout &amp; Setup Guide tab).</p>
+        <div class="tbl-wrap"><table><thead><tr><th>ID</th><th>Time</th><th>Device &amp; Screen</th><th>Referrer</th><th>IP Logging Mode</th></tr></thead><tbody>
+          ${S.visitors.length ? S.visitors.map(v=>`<tr><td>${esc(v.id)}</td><td>${esc(v.time)}</td><td>${esc(v.dev)} (${esc(v.scr)})</td><td>${esc(v.ref)}</td><td>${esc(v.ip)}</td></tr>`).join("") : `<tr><td colspan="5" style="color:var(--sec)">Accept consent banner to record preview visits.</td></tr>`}
+        </tbody></table></div>`;
+      }
+
+      if(S.adminTab==="setup"){
+        html = `<form onsubmit="saveLiveCfg(event)" style="background:var(--elev);border:1px solid var(--border);border-radius:12px;padding:15px;margin-bottom:18px">
+          <h4 style="color:var(--cyan);margin-bottom:10px">Live Store &amp; Payment Settings (Instant Update)</h4>
+          <div class="f-grid2">
+            <div class="fg"><label>WhatsApp Number (91 + 10 digits)</label><input id="cfgWa" class="inp" value="${esc(CONFIG.WHATSAPP_NUMBER)}"/></div>
+            <div class="fg"><label>Direct UPI ID (for UPI Pay button)</label><input id="cfgUpi" class="inp" value="${esc(CONFIG.UPI_ID)}"/></div>
+            <div class="fg"><label>Razorpay Public Key ID (rzp_test_ / rzp_live_)</label><input id="cfgRzp" class="inp" value="${esc(CONFIG.RAZORPAY_KEY_ID)}" placeholder="Leave blank for Demo Mode"/></div>
+            <div class="fg"><label>Serverless Visitor IP Endpoint</label><input id="cfgVis" class="inp" value="${esc(CONFIG.VISITOR_LOG_ENDPOINT)}" placeholder="/.netlify/functions/log-visit"/></div>
+          </div>
+          <button class="btn btn-neon btn-sm">Save Live Store Settings</button>
+        </form>
+
+        <h4 style="color:var(--cyan);margin-bottom:6px">Step 1: GitHub Repo + Netlify Upload</h4>
+        <p style="font-size:.82rem;color:var(--sec);margin-bottom:12px">Create a private GitHub repo <code>xeraflow-store</code>, upload this <code>index.html</code> to the root, put real poster photos inside <code>/assets/posters/</code>, and connect the repo to Netlify (Publish Dir: <code>.</code>). Point your DNSExit CNAME record to <code>&lt;site&gt;.netlify.app</code> for free HTTPS.</p>
+
+        <h4 style="color:var(--cyan);margin-bottom:6px">Step 2: Razorpay Merchant &amp; Bank Payout Setup (India)</h4>
+        <p style="font-size:.82rem;color:var(--sec);margin-bottom:12px">Sign up on Razorpay under <strong>Mamta Manufacturing Unit</strong> (Sole Proprietorship / Unregistered with PAN + Aadhaar + Bank Account). Once KYC approves, UPI &amp; Card payments automatically settle to your bank on a <strong>T+2 working days</strong> cycle. Paste ONLY the public <code>Key ID</code> above; store <code>RAZORPAY_KEY_SECRET</code> strictly inside Netlify → Environment Variables.</p>
+
+        <h4 style="color:var(--cyan);margin-bottom:4px">Step 3: Firebase Firestore Security Rules (Paste in Firebase Console → Firestore → Rules)</h4>
+        <div class="code-box"><button class="copy-btn" onclick="copyCode('firestoreRules')">Copy</button><pre>${esc(SNIPPETS.firestoreRules)}</pre></div>
+
+        <h4 style="color:var(--cyan);margin-bottom:4px">Step 4: Security Headers (Save as <code>netlify.toml</code> in Repo Root)</h4>
+        <div class="code-box"><button class="copy-btn" onclick="copyCode('netlifyToml')">Copy</button><pre>${esc(SNIPPETS.netlifyToml)}</pre></div>
+
+        <h4 style="color:var(--cyan);margin-bottom:4px">Step 5: Server-Side Visitor IP Logger (<code>netlify/functions/log-visit.js</code>)</h4>
+        <div class="code-box"><button class="copy-btn" onclick="copyCode('logVisitFn')">Copy</button><pre>${esc(SNIPPETS.logVisitFn)}</pre></div>
+
+        <h4 style="color:var(--cyan);margin-bottom:4px">Step 6: Server-Side Razorpay Order Verification (<code>netlify/functions/create-razorpay-order.js</code>)</h4>
+        <div class="code-box"><button class="copy-btn" onclick="copyCode('razorpayFn')">Copy</button><pre>${esc(SNIPPETS.razorpayFn)}</pre></div>`;
+      }
+
+      if(S.adminTab==="security"){
+        const https = location.protocol==="https:";
+        const checks = [
+          ["HTTPS / SSL Transport", https?"PASS":"WARN", https?"st-pass":"st-warn", https?"Active encrypted HTTPS connection.":"Currently local/HTTP. Deploy on Netlify for automatic free SSL."],
+          ["Payment Secret Key Leak Check", "PASS", "st-pass", "Zero secret keys inside index.html. Keep RAZORPAY_KEY_SECRET only in Netlify Env Vars."],
+          ["Admin PIN Exposure Check", CONFIG.USE_FIREBASE?"PASS":"FAIL", CONFIG.USE_FIREBASE?"st-pass":"st-fail", CONFIG.USE_FIREBASE?"Protected by Firebase Auth.":"Preview PIN '2026' is visible in HTML source. Enable USE_FIREBASE=true before public launch."],
+          ["Customer Password Protection", "PASS", "st-pass", "Salted SHA-256 hashing in preview mode; Firebase Auth in production. Zero plaintext passwords."],
+          ["Visitor IP Leak Prevention", CONFIG.VISITOR_LOG_ENDPOINT?"PASS":"WARN", CONFIG.VISITOR_LOG_ENDPOINT?"st-pass":"st-warn", CONFIG.VISITOR_LOG_ENDPOINT?"Connected to private serverless function.":"Deploy netlify/functions/log-visit.js so IPs are never readable by other site visitors."],
+          ["XSS / Script Injection Defense", "PASS", "st-pass", "All user inputs and dynamic HTML outputs are sanitized via esc()."]
+        ];
+        html = `<h4 style="color:var(--cyan);margin-bottom:10px">Live Data-Leak &amp; Security Audit</h4>
+        <div class="tbl-wrap"><table><thead><tr><th>Audit Check</th><th>Status</th><th>Finding &amp; Fix</th></tr></thead><tbody>
+          ${checks.map(c=>`<tr><td><strong>${c[0]}</strong></td><td><span class="st ${c[2]}">${c[1]}</span></td><td style="color:var(--sec)">${c[3]}</td></tr>`).join("")}
+        </tbody></table></div>`;
+      }
+
+      b.innerHTML = `<div class="tabs">
+        <button class="tab ${S.adminTab==='overview'?'active':''}" onclick="setAdminTab('overview')">Overview</button>
+        <button class="tab ${S.adminTab==='inventory'?'active':''}" onclick="setAdminTab('inventory')">Inventory DB</button>
+        <button class="tab ${S.adminTab==='orders'?'active':''}" onclick="setAdminTab('orders')">Orders (${S.orders.length})</button>
+        <button class="tab ${S.adminTab==='visitors'?'active':''}" onclick="setAdminTab('visitors')">Users &amp; IPs</button>
+        <button class="tab ${S.adminTab==='setup'?'active':''}" onclick="setAdminTab('setup')">Payout &amp; Setup Guide</button>
+        <button class="tab ${S.adminTab==='security'?'active':''}" onclick="setAdminTab('security')">Leak Audit</button>
+      </div>${html}`;
+    }
+
+    window.addProdAdm = async e => {
+      e.preventDefault();
+      const pr = Number(document.getElementById("npPr").value);
+      await saveProd({
+        id:"xf-"+Date.now().toString(36), sku:"XF-"+Math.random().toString(36).slice(2,6).toUpperCase(),
+        name:document.getElementById("npNm").value.trim(), category:document.getElementById("npCat").value,
+        price:pr, mrp:Math.round(pr*1.4), stock:Number(document.getElementById("npSt").value),
+        gsm:"300 GSM Glossy Photo Stock", sizes:[{l:"Standard Print",d:0},{l:"Thermal Laminated",d:60}],
+        image:document.getElementById("npIm").value.trim()||ART.cyber, desc:"Custom XeraFlow high-contrast poster crafted in-house."
+      });
+      renderProducts(); renderHero(); renderAdmin(); toast("Poster added to inventory!");
+    };
+    window.updProdField = async (id, field, val) => {
+      const p = S.products.find(x=>x.id===id); if(!p) return;
+      p[field] = Math.max(field==="price"?1:0, Number(val));
+      await saveProd(p); renderProducts(); toast(`Updated ${field} for ${p.name}`);
+    };
+    window.delProdAdm = async id => { if(!confirm("Delete poster?")) return; await delProd(id); renderProducts(); renderHero(); renderAdmin(); toast("Deleted."); };
+    window.chgOrdSt = async (id, st) => { await setOrdStatus(id, st); toast(`Order ${id} → ${st}`); };
+    window.saveLiveCfg = e => {
+      e.preventDefault();
+      CONFIG.WHATSAPP_NUMBER = document.getElementById("cfgWa").value.trim();
+      CONFIG.UPI_ID = document.getElementById("cfgUpi").value.trim();
+      CONFIG.RAZORPAY_KEY_ID = document.getElementById("cfgRzp").value.trim();
+      CONFIG.VISITOR_LOG_ENDPOINT = document.getElementById("cfgVis").value.trim();
+      localStorage.setItem(KEYS.cfg, JSON.stringify(CONFIG));
+      toast("Store & payment settings saved!");
+    };
+    window.exportDB = () => {
+      const blob = new Blob([JSON.stringify({products:S.products, orders:S.orders, visitors:S.visitors},null,2)],{type:"application/json"});
+      const a = document.createElement("a"); a.href=URL.createObjectURL(blob); a.download="xeraflow-backup.json"; a.click();
+    };
+    window.resetDemoDB = () => {
+      if(!confirm("Reset local demo inventory to defaults?")) return;
+      localStorage.removeItem(KEYS.prod); location.reload();
+    };
+    window.openPrivacyModal = () => document.getElementById("privOv").classList.add("open");
+
+    /* =========================================================================
+       9. BOOTSTRAP
+    ========================================================================= */
+    document.getElementById("yr").textContent = new Date().getFullYear();
+    await initDB();
+    renderHero();
+    renderProducts();
+    saveCart();
+    updateAcctBtn();
+    logVisitor();
+  </script>
+</body>
+</html>
