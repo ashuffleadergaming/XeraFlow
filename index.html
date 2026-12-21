@@ -181,7 +181,7 @@
 
   <header class="nav">
     <div class="nav-in">
-      <div class="brand" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+      <div class="brand" onclick="window.location.reload()" title="Refresh XeraFlow">
         <div class="logo">XF</div>
         <div>
           <div class="b-name">XERA<em>FLOW</em></div>
@@ -406,8 +406,8 @@
       // Cryptographic verifier for offline static fallback (PBKDF2-SHA256, 120k rounds)
       // When deployed on Netlify, server-side /.netlify/functions/admin-auth handles auth first.
       const AUTH_VERIFIER = Object.freeze({
-        s: "9631c7ca06f6cce52e110fbc51a6ec25",
-        h: "82b5c80902aaddbe6a9004183aec93e6023da166fb20271cd1e385e9868b9a86",
+        s: "77c19ce95c36cbddd33cba5e3c994c37",
+        h: "8b14aa641617fde42be904fa6d694f52b4d5e844b03831d7651d2cac104ce403",
         i: 120000
       });
 
